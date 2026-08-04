@@ -3,29 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🚀 Установщик программ</title>
+    <title>📦 Каталог программ</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <!-- Заголовок -->
         <header>
-            <h1>📦 Установка программ</h1>
-            <p class="subtitle">Выберите программы для установки</p>
-            <div class="controls">
-                <button id="selectAllBtn">✅ Выбрать все</button>
-                <button id="deselectAllBtn">❌ Снять все</button>
-                <button id="installBtn" class="install-btn">🚀 Установить выбранное</button>
+            <h1>📦 Каталог программ</h1>
+            <p class="subtitle">Нажмите на название программы, чтобы перейти на официальный сайт для скачивания</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск программ..." onkeyup="searchPrograms()">
             </div>
         </header>
 
         <!-- Список программ -->
         <main id="programList">
-            <!-- Программы будут загружены из JSON -->
+            <!-- Программы загружаются из JSON -->
         </main>
 
-        <!-- Статус установки -->
-        <div id="status" class="status"></div>
+        <!-- Счетчик -->
+        <footer>
+            <p id="counter">Всего программ: 0</p>
+        </footer>
     </div>
 
     <script src="script.js"></script>
