@@ -1,0 +1,74 @@
+{
+  "programs": [
+    {
+      "name": "CrystalDiskInfo",
+      "description": "Просмотр состояния жёстких дисков",
+      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.7.0/CrystalDiskInfo9_7_0Ads.exe/download",
+      "winget": null,
+      "icon": "💾"
+    },
+    {
+      "name": "DroidCam",
+      "description": "Используйте смартфон как веб-камеру",
+      "url": "https://files.dev47apps.net/win/DroidCam.Setup.6.5.2.exe",
+      "winget": null,
+      "icon": "📱"
+    },
+    {
+      "name": "Git",
+      "description": "Система контроля версий",
+      "url": "https://git-scm.com",
+      "winget": "Git.Git",
+      "icon": "🐙"
+    },
+    {
+      "name": "Discord",
+      "description": "Общение и голосовые чаты для геймеров",
+      "url": "https://discord.com/download",
+      "winget": "Discord.Discord",
+      "icon": "💬"
+    },
+    {
+      "name": "Steam",
+      "description": "Цифровой магазин игр",
+      "url": "https://store.steampowered.com/about/",
+      "winget": "Valve.Steam",
+      "icon": "🎮"
+    },
+    {
+      "name": "Visual Studio Code",
+      "description": "Редактор кода от Microsoft",
+      "url": "https://code.visualstudio.com",
+      "winget": "Microsoft.VisualStudioCode",
+      "icon": "💻"
+    },
+    {
+      "name": "7-Zip",
+      "description": "Архиватор файлов",
+      "url": "https://www.7-zip.org",
+      "winget": "7zip.7zip",
+      "icon": "📦"
+    },
+    {
+      "name": "AnyDesk",
+      "description": "Удалённый доступ к компьютеру",
+      "url": "https://anydesk.com/ru/downloads/windows",
+      "winget": "AnyDesk.AnyDesk",
+      "icon": "🖥️"
+    },
+    {
+      "name": "Opera GX",
+      "description": "Браузер для геймеров",
+      "url": "https://www.opera.com/gx",
+      "winget": "Opera.OperaGX",
+      "icon": "🌐"
+    },
+    {
+      "name": "uTorrent",
+      "description": "Торрент-клиент",
+      "url": "https://www.utorrent.com/downloads/win",
+      "winget": null,
+      "icon": "⚡"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #e0e0e0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Заголовок */
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.5em;
+    background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #8888aa;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+/* Кнопки управления */
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.controls button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+#selectAllBtn {
+    background: #2d2d44;
+    color: #a0a0c0;
+}
+
+#selectAllBtn:hover {
+    background: #3d3d5a;
+}
+
+#deselectAllBtn {
+    background: #2d2d44;
+    color: #a0a0c0;
+}
+
+#deselectAllBtn:hover {
+    background: #3d3d5a;
+}
+
+.install-btn {
+    background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+    color: white;
+    padding: 10px 30px !important;
+    margin-left: auto;
+}
+
+.install-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.4);
+}
+
+.install-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Список программ */
+#programList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.program-item {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.program-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(0, 210, 255, 0.3);
+    transform: translateX(5px);
+}
+
+.program-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #00d2ff;
+}
+
+.program-item .info {
+    flex: 1;
+}
+
+.program-item .name {
+    font-weight: 600;
+    font-size: 1.05em;
+    color: #ffffff;
+}
+
+.program-item .description {
+    font-size: 0.85em;
+    color: #8888aa;
+    margin-top: 2px;
+}
+
+.program-item .badges {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.badge {
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.badge-winget {
+    background: #2d2d44;
+    color: #a0a0c0;
+}
+
+.badge-url {
+    background: #1a3a4a;
+    color: #4fc3ff;
+}
+
+.program-item .actions {
+    display: flex;
+    gap: 8px;
+}
+
+.program-item .actions button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-site {
+    background: #2d2d44;
+    color: #a0a0c0;
+}
+
+.btn-site:hover {
+    background: #3d3d5a;
+    color: white;
+}
+
+.btn-install-single {
+    background: #00d2ff;
+    color: #1a1a2e;
+}
+
+.btn-install-single:hover {
+    background: #3a7bd5;
+    color: white;
+}
+
+/* Статус */
+.status {
+    margin-top: 20px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: none;
+    font-size: 14px;
+}
+
+.status.active {
+    display: block;
+}
+
+.status.success {
+    border-color: #66bb6a;
+    background: rgba(102, 187, 106, 0.1);
+}
+
+.status.error {
+    border-color: #ef5350;
+    background: rgba(239, 83, 80, 0.1);
+}
+
+.status .log {
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: #8888aa;
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+/* Анимация загрузки */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #8888aa;
+}
+
+.spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #00d2ff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    .container { padding: 15px; }
+    h1 { font-size: 1.8em; }
+    .controls { flex-direction: column; }
+    .install-btn { margin-left: 0; }
+    .program-item { flex-wrap: wrap; }
+    .program-item .badges { order: 2; width: 100%; margin-top: 5px; }
+    .program-item .actions { order: 3; width: 100%; }
+}

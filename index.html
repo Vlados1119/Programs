@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Установщик программ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок -->
+        <header>
+            <h1>📦 Установка программ</h1>
+            <p class="subtitle">Выберите программы для установки</p>
+            <div class="controls">
+                <button id="selectAllBtn">✅ Выбрать все</button>
+                <button id="deselectAllBtn">❌ Снять все</button>
+                <button id="installBtn" class="install-btn">🚀 Установить выбранное</button>
+            </div>
+        </header>
+
+        <!-- Список программ -->
+        <main id="programList">
+            <!-- Программы будут загружены из JSON -->
+        </main>
+
+        <!-- Статус установки -->
+        <div id="status" class="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
